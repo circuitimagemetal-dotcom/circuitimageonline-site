@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found — CIRCUIT IMAGE MFG</title>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="/templates/sing/css/template.css" type="text/css" />
+  <style>
+    .missing { width: 938px; margin: 40px auto; font-family: Arial, Helvetica, sans-serif; color: #012043; }
+    .missing a { color: #012043; }
+  </style>
+  <script type="text/javascript">
+  (function () {
+    var map = {
+      "54": "/",
+      "56": "/about/",
+      "57": "/products/",
+      "58": "/services/",
+      "59": "/capabilities/",
+      "60": "/contact/",
+      "61": "/contact/",
+      "63": "/iso/"
+    };
+    var params = window.location.search;
+    var match = /[?&]id=(\d+)/.exec(params);
+    if (match && map[match[1]]) {
+      window.location.replace(map[match[1]]);
+    }
+  })();
+  </script>
+</head>
+<body>
+  <div class="missing">
+    <p><a href="/"><img src="/images/stories/logo1.png" alt="CIRCUIT IMAGE MFG" style="border: 0; max-width: 280px;" /></a></p>
+    <h1>Page not found</h1>
+    <p>The page you requested is not on this site. Old Joomla addresses such as
+    <code>index.php?option=com_content&amp;view=article&amp;id=…</code> are redirected automatically when possible.</p>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">About us</a></li>
+      <li><a href="/products/">Products</a></li>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/capabilities/">Capabilities</a></li>
+      <li><a href="/contact/">Contact us</a></li>
+    </ul>
+  </div>
+</body>
+</html>

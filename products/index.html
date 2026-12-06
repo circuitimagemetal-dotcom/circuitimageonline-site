@@ -1,0 +1,190 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-gb" lang="en-gb">
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="circuitimageonline, Circuit Image, PCB, printed circuit boards, PCBA, Singapore" />
+  <meta name="description" content="Single-sided, double-sided, flexible, and multilayer printed circuit boards." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products</title>
+  <link href="../favicon.ico" rel="shortcut icon" type="image/x-icon" />
+  <link rel="stylesheet" href="../templates/system/css/system.css" type="text/css" />
+  <link rel="stylesheet" href="../templates/system/css/general.css" type="text/css" />
+  <link rel="stylesheet" type="text/css" href="../templates/sing/css/template.css" />
+  <!--[if IE 6]><link rel="stylesheet" href="../templates/sing/css/template.ie6.css" type="text/css" media="screen" /><![endif]-->
+  <!--[if IE 7]><link rel="stylesheet" href="../templates/sing/css/template.ie7.css" type="text/css" media="screen" /><![endif]-->
+  <script type="text/javascript" src="../templates/sing/script.js"></script>
+</head>
+<body>
+<div id="art-page-background-simple-gradient"></div>
+<div id="art-main">
+<div class="art-Sheet">
+    <div class="art-Sheet-body">
+		<div class="art-Header">
+			<p>&nbsp;</p>
+			<p>&nbsp;</p>
+			<p>&nbsp;</p>
+			<p>&nbsp;</p>
+			<p><a href="../index.html"><img src="../images/stories/logo1.png" alt="CIRCUIT IMAGE MFG" border="0" style="margin-left: 15px; border: 0pt none;" /></a><span style="font-weight: bold; font-size: 20px; vertical-align: middle; width: 284px; color: #000098; line-height: 107px; font-family: Franklin Gothic Medium; height: 81px;"> </span></p>
+		</div>
+    </div>
+<div class="art-nav">
+	<div class="l"></div>
+	<div class="r"></div>
+<ul class="art-menu"><li><a href="../index.html"><span class="l"> </span><span class="r"> </span><span class="t">HOME</span></a></li><li><a href="../about/"><span class="l"> </span><span class="r"> </span><span class="t">ABOUT US</span></a></li><li class="active"><a href="../products/" class="active"><span class="l"> </span><span class="r"> </span><span class="t">PRODUCTS</span></a></li><li><a href="../services/"><span class="l"> </span><span class="r"> </span><span class="t">SERVICES</span></a></li><li><a href="../capabilities/"><span class="l"> </span><span class="r"> </span><span class="t">CAPABILITIES</span></a></li><li><a href="../contact/"><span class="l"> </span><span class="r"> </span><span class="t">CONTACT US</span></a></li></ul>
+</div>
+<div style="width: 100%; background: #012043; height: 215px;">
+	<div style="width: 50%; float: left; height: 100%;">
+<style>
+	#previewPane, #galleryContainer {
+		border: 0px solid #CCCCCC;
+	}
+	#previewPane img, #waitMessage {
+		height: 215px;
+		width: 469px;
+		border: none;
+	}
+	#previewPane a { background: none; }
+</style>
+<script src="../modules/mod_slidergallery/js/image-slideshow.js" type="text/javascript"></script>
+<script type="text/javascript">
+	function startSlide(e) {
+		if (document.all) e = event;
+		var id = this.id;
+		var imgs = this.getElementsByTagName('IMG');
+		if (imgs.length) imgs[0].src = '../modules/mod_slidergallery/images/' + this.id + '_over.gif';
+		if (this.id == 'arrow_right') {
+			slideSpeedMultiply = Math.floor((e.clientX - this.offsetLeft) / 5);
+			slideSpeed = -1 * slideSpeedMultiply;
+			slideSpeed = Math.max(-10, slideSpeed);
+		} else {
+			slideSpeedMultiply = 10 - Math.floor((e.clientX - this.offsetLeft) / 5);
+			slideSpeed = 1 * slideSpeedMultiply;
+			slideSpeed = Math.min(10, slideSpeed);
+			if (slideSpeed < 0) slideSpeed = 10;
+		}
+	}
+	function releaseSlide() {
+		var imgs = this.getElementsByTagName('IMG');
+		if (imgs.length) imgs[0].src = '../modules/mod_slidergallery/images/' + this.id + '.gif';
+		slideSpeed = 0;
+	}
+	function showPreview(imagePath, imageIndex) {
+		var subImages = document.getElementById('previewPane').getElementsByTagName('IMG');
+		if (subImages.length == 0) {
+			var img = document.createElement('IMG');
+			document.getElementById('previewPane').appendChild(img);
+		} else img = subImages[0];
+		if (displayWaitMessage) {
+			document.getElementById('waitMessage').style.display = 'inline';
+		}
+		img.onload = function () { hideWaitMessageAndShowCaption(imageIndex - 1); };
+		img.src = imagePath;
+	}
+	function hideWaitMessageAndShowCaption(imageIndex) {
+		document.getElementById('waitMessage').style.display = 'none';
+	}
+	window.onload = initSlideShow;
+</script>
+<link rel="stylesheet" href="../modules/mod_slidergallery/css/image-slideshow.css" type="text/css" />
+<div id="slidergallery" style="width: 469px;">
+	<div id="previewPane" style="height: 215px; background: transparent;">
+		<img src="../images/banners/1.jpg" alt="Circuit Image" />
+		<div id="waitMessage">&nbsp;</div>
+	</div>
+	<div id="galleryContainer" style="background: transparent;">
+		<div id="arrow_left"><img src="../modules/mod_slidergallery/images/arrow_left.gif" alt="" /></div>
+		<div id="arrow_right"><img src="../modules/mod_slidergallery/images/arrow_right.gif" alt="" /></div>
+		<div id="theImages">
+			<a href="#" onclick="showPreview('../images/banners/1.jpg','1');return false"><div id="arrow_center"></div></a>
+			<a href="#" onclick="showPreview('../images/banners/2.jpg','2');return false"><div id="arrow_center"></div></a>
+			<a href="#" onclick="showPreview('../images/banners/3.jpg','3');return false"><div id="arrow_center"></div></a>
+			<a href="#" onclick="showPreview('../images/banners/4.jpg','4');return false"><div id="arrow_center"></div></a>
+			<a href="#" onclick="showPreview('../images/banners/5.jpg','5');return false"><div id="arrow_center"></div></a>
+			<a href="#" onclick="showPreview('../images/banners/6.jpg','6');return false"><div id="arrow_center"></div></a>
+			<div id="slideEnd"></div>
+		</div>
+	</div>
+</div>
+	</div>
+	<div style="width: 50%; float: left; height: 100%;">
+		<address style="padding-left: 30px;"><br /></address>
+		<address style="padding-left: 30px;"><br /></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;">Specialize in the manufacturing of PRINTED CIRCUITS BOARDS - having factory in Singapore and China for prototyping and High/low volume , High Mix models.</span></address>
+		<address style="padding-left: 30px;"></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;">Single , Double sided plated thru holes , Hybrid and Multilayer Rigid PCB up to 20 layers.</span></address>
+		<address style="padding-left: 30px;"></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;">Flexible Circuits Boards- Single , Double -sided and 6 layer. </span></address>
+		<address style="padding-left: 30px;"></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;">Specialize also in PAD's Over Vias, High Frequency materials (Rogers, Taconic, Nelco) and Edge Plating Technology.</span></address>
+		<address style="padding-left: 30px;"></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;"> </span></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;">Impedance control and Differential control P.C.B</span></address>
+		<address style="padding-left: 30px;"></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;">P.C.B- Layout and Design from electronics schematic.</span></address>
+		<address style="padding-left: 30px;"></address>
+		<address style="padding-left: 30px;"><span style="color: #ffffff;">P.C.B- Assembly , turn-key.</span></address>
+		<address style="padding-left: 30px;"></address>
+		<p style="padding-left: 30px;"><span style="color: #ffffff;"><br /></span></p>
+	</div>
+</div>
+<div class="cleared"></div>
+<div style="width: 100%; height: 11px; color: #b5b5b5; background: #b5b5b5;">.</div>
+<div class="art-contentLayout">
+<div class="art-content-wide">
+<div class="art-Post">
+<div class="art-PostContent">
+<div class="art-article"><p><strong><span style="color: #012043;">Products </span></strong></p>
+<p><span style="font-size: small;"><strong><span style="color: #012043;"><br /></span></strong></span></p>
+<table style="width: 706px; height: 280px;" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="border-left: 2.5px solid #012043; padding-left: 10px; background-color: #ffffff; width: 50%; text-align: justify;">
+<ul>
+<li style="text-align: justify;"><span style="color: #000000;"><span style="font-size: small;">Single Sided PCB's for use in Consumer Products.</span></span><span style="color: #000000;"><span style="font-size: small;"><img src="../images/stories/product.png" border="0" width="144" height="191" style="float: right; margin-right:50px; border: 0pt none;" /></span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">Double Sided with or without Plated Thru holes for use </span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">in Power Supply, Memory Cards, Control Cards and others.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">Flexible circuits for control, connectors etc.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">Multi Layered up to 20, use in Wireless control, Hand phone, </span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">Avionics, Local Area Network communication and Blue tooth.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">High Frequency and Low D.K P.C.B, using Roger, Taconic, Nelco material.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">PAD's Over Vias P.C.B.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">Depth control P.C.B.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">High T.G P.C.B.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">PCB design and layout service.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">Rigid Printed Circuit Board Assembly. </span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;">Precious metal recovery-Gold and Silver.</span></span></li>
+<li><span style="font-size: small;"><span style="color: #000000;"><strong>ISO 9001:2015 , PCB Fab &amp; PCB Assembly </strong></span></span></li>
+<li></li>
+</ul>
+<ul>
+</ul>
+<br /></td>
+</tr>
+</tbody>
+</table>
+
+</div><span class="article_separator">&nbsp;</span>
+</div>
+<div class="cleared"></div>
+</div>
+</div>
+</div>
+<div class="cleared"></div>
+<div style="width: 100%">
+ <div style="float: left; width: 570px;"></div>
+ <div style="float: left; width: 340px;">&nbsp;</div>
+</div>
+<div class="art-Footer">
+ <div class="bmenu">
+	<p><span style="color: #012043;">©2010 CIRCUIT IMAGE MFG PTE LTD.</span></p>
+ </div>
+ <div class="binfo"></div>
+</div>
+    </div>
+</div>
+<div class="cleared"></div>
+</div>
+</body>
+</html>

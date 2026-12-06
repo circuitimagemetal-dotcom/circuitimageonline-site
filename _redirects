@@ -1,0 +1,17 @@
+# Old Joomla com_content article IDs -> pretty paths
+# Cloudflare Pages: query strings are preserved; path-only rules below
+# catch /index.php (no pretty mapping without the id).
+/index.php / 301
+
+# Common static leftovers from Joomla (do not publish admin)
+/administrator/* / 301
+
+# If a host supports query matching (Netlify):
+/index.php option=com_content&id=54 / 301
+/index.php option=com_content&id=56 /about/ 301
+/index.php option=com_content&id=57 /products/ 301
+/index.php option=com_content&id=58 /services/ 301
+/index.php option=com_content&id=59 /capabilities/ 301
+/index.php option=com_content&id=60 /contact/ 301
+/index.php option=com_content&id=61 /contact/ 301
+/index.php option=com_content&id=63 /iso/ 301
