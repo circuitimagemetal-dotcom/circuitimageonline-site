@@ -12,7 +12,6 @@ A clean static copy of [www.circuitimageonline.com.sg](https://www.circuitimageo
 | Services | `/services/` | `/index.php?option=com_content&view=article&id=58&Itemid=49` |
 | Capabilities | `/capabilities/` | `/index.php?option=com_content&view=article&id=59&Itemid=2` |
 | Contact us | `/contact/` | `/index.php?option=com_content&view=article&id=61&Itemid=41` (id=60 is an older contact article; also mapped here) |
-| ISO 9001:2015 | `/iso/` | `/index.php?option=com_content&view=article&id=63` (not in the main menu; original text is “Under Construction”) |
 
 A `404.html` maps leftover `index.php?…&id=N` query strings to the new paths (this works on GitHub Pages because unknown paths, including `/index.php`, are served as the 404 page and keep the query string). `_redirects` provides the same mappings for Cloudflare Pages / Netlify-style hosts.
 
@@ -48,7 +47,7 @@ Do not publish Joomla `/administrator/` or any `configuration.php` from the old 
 - **No contact form.** Contact is addresses, phone/fax, and mailto links only. If a form is wanted later, a service such as Formspree or Cloudflare Forms can post to email without bringing back PHP.
 - **Joomla search** (`/index.php?option=com_search`) existed but was not linked from the public menu. Not copied (it needs a backend). A static site can later use a client-side search if needed.
 - **Login / registered area** (`/index.php?option=com_user`) existed but was not in the public menu. Not copied. There is no private content on the public pages.
-- **Frontpage blog listing** (`/index.php?option=com_content&view=frontpage`) listed Home, Contact, and the unfinished ISO article with pagination. The public “HOME” menu item is the custom homepage, which is what this copy reproduces.
+- **Frontpage blog listing** (`/index.php?option=com_content&view=frontpage`) listed Home, Contact, and another unfinished article with pagination. The public “HOME” menu item is the custom homepage, which is what this copy reproduces.
 
 ## Notes about the original content
 
@@ -56,6 +55,7 @@ Do not publish Joomla `/administrator/` or any `configuration.php` from the old 
 - Original typographical quirks were left in the body copy (for example “Capabalities” in a heading, “Jewelery”, “anaylsis”, “Home articale” in old metadata).
 - The services photo filename is `images/stories/hk custom .jpg` (spaces preserved).
 - Article IDs 1–53, 55, 62, and 64–120 returned 404. There was no sitemap. `robots.txt` on the old host disallowed `/images/` and `/templates/` (not copied).
+- A leftover unfinished article (old Joomla id=63) and quality-standard certification wording were removed from the public site. Old links to that article now go to the homepage.
 
 ## License / credit
 
